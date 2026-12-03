@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="24" fill="#FAF9F7"/>
+  <circle cx="700" cy="420" r="190" fill="#F98748" fill-opacity="0.15"/>
+  <circle cx="110" cy="80" r="150" fill="#38B6FF" fill-opacity="0.14"/>
+  <rect x="64" y="60" width="672" height="380" rx="24" fill="#FFFFFF" stroke="#ECE9E5" stroke-width="2"/>
+  <rect x="104" y="98" width="210" height="32" rx="16" fill="#EAF7FF"/>
+  <text x="124" y="119" fill="#0B84D0" font-family="Inter, sans-serif" font-size="13" font-weight="700">STUDIO OPEN HOUSE · DELHI</text>
+  <text x="104" y="182" fill="#18181B" font-family="Plus Jakarta Sans, sans-serif" font-size="38" font-weight="800">Ankle Gaming Studio Tour</text>
+  <text x="104" y="226" fill="#52525B" font-family="Inter, sans-serif" font-size="18" font-weight="500">Meet our UI artists, playtest upcoming builds &amp; join our Q&amp;A</text>
+  <g transform="translate(104, 270)">
+    <rect width="270" height="114" rx="16" fill="#FFF5EE" stroke="#FDD9C3"/>
+    <text x="24" y="42" fill="#C2410C" font-family="Inter, sans-serif" font-size="13" font-weight="700">SATURDAY · 4:00 PM IST</text>
+    <text x="24" y="76" fill="#18181B" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">120 RSVP Spots Left</text>
+  </g>
+  <g transform="translate(402, 270)">
+    <rect width="290" height="114" rx="16" fill="#F6F6F7" stroke="#E7E5E4"/>
+    <text x="24" y="42" fill="#52525B" font-family="Inter, sans-serif" font-size="13" font-weight="700">GOOGLE BUSINESS OFFER</text>
+    <text x="24" y="76" fill="#18181B" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">Free Collector Pin</text>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F98748"/>
+      <stop offset="55%" stop-color="#E860F0"/>
+      <stop offset="100%" stop-color="#38B6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#cbg)"/>
+  <rect x="44" y="44" width="712" height="412" rx="24" fill="#12131A" fill-opacity="0.86"/>
+  <rect x="84" y="84" width="168" height="32" rx="16" fill="#E860F0" fill-opacity="0.22"/>
+  <text x="104" y="105" fill="#F9D8FF" font-family="Inter, sans-serif" font-size="13" font-weight="700">CREATOR SPOTLIGHT</text>
+  <text x="84" y="176" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="42" font-weight="800">Community Squad</text>
+  <text x="84" y="228" fill="#FBC29B" font-family="Plus Jakarta Sans, sans-serif" font-size="42" font-weight="800">Weekend Highlights</text>
+  <text x="84" y="278" fill="#D4D4D8" font-family="Inter, sans-serif" font-size="17" font-weight="500">Top 10 Clutch Plays · $10K Creator Bounty · Fan Voting Open</text>
+  <g transform="translate(84, 322)">
+    <rect width="160" height="48" rx="24" fill="#38B6FF"/>
+    <text x="32" y="30" fill="#08111A" font-family="Inter, sans-serif" font-size="15" font-weight="800">WATCH REEL ▶</text>
+  </g>
+  <circle cx="610" cy="250" r="96" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <polygon points="594,214 594,286 652,250" fill="#F98748"/>
+</svg>

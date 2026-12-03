@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141622"/>
+      <stop offset="52%" stop-color="#1F2437"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 120) rotate(135) scale(360)">
+      <stop stop-color="#38B6FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38B6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 400) rotate(-35) scale(340)">
+      <stop stop-color="#F98748" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#E860F0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#bg1)"/>
+  <rect width="800" height="500" rx="24" fill="url(#glowA)"/>
+  <rect width="800" height="500" rx="24" fill="url(#glowB)"/>
+  <g opacity="0.16" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+  <rect x="56" y="54" width="186" height="34" rx="17" fill="#38B6FF" fill-opacity="0.18" stroke="#38B6FF" stroke-opacity="0.5"/>
+  <circle cx="76" cy="71" r="5" fill="#38B6FF"/>
+  <text x="90" y="76" fill="#E0F4FF" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1">SEASON 04 LAUNCH</text>
+  <text x="56" y="168" fill="#FFFFFF" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="48" font-weight="800">NEON RIFT</text>
+  <text x="56" y="224" fill="#38B6FF" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="44" font-weight="800">CHAMPIONSHIP</text>
+  <text x="56" y="274" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="18" font-weight="500">Global Finals · Live Drops · Creator Co-Streams</text>
+  <rect x="56" y="324" width="210" height="52" rx="26" fill="#F98748"/>
+  <text x="94" y="356" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="16" font-weight="700">DECEMBER 12 · UTC</text>
+  <g transform="translate(525, 135)">
+    <rect width="210" height="230" rx="28" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <path d="M105 42L52 178L92 160L116 105L132 138L108 164L158 178L105 42Z" fill="#38B6FF"/>
+    <text x="48" y="206" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">ANKLE GAMING</text>
+  </g>
+</svg>
